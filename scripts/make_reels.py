@@ -40,10 +40,10 @@ def end():
     c=Image.new("RGBA",(W,H),"white"); d=ImageDraw.Draw(c)
     l=Image.open(A+"logo_color.png").convert("RGBA"); l=l.crop(l.getchannel("A").getbbox()); l.thumbnail((430,230)); c.alpha_composite(l,((W-l.width)//2,120))
     d.text((540,395),"선유도역2차 아이에스비즈타워",font=F("Bold",66),fill=INK,anchor="mm")
-    rows=[("소재지","서울시 영등포구 양평동4가 80"),("거래","임대 5,000 / 500만원 (VAT별도)"),("면적","전용 163.8㎡ (49.55평)"),("","계약 322.2㎡ (97.47평)"),("층","11층 / 총 15층"),("방향","북동향 (주된 출입구 기준)"),("관리비","내부 관리규약에 따름"),("주차","가능 (건물 총 281대)"),("용도","공장 (지식산업센터)"),("사용승인일","2014.11.19"),("입주","즉시입주 가능")]
+    rows=[("소재지","서울시 영등포구 양평동4가 80"),("거래","임대 5,000 / 500만원 (VAT별도)"),("면적","전용 163.8㎡ (49.55평)"),("","계약 322.2㎡ (97.47평)"),("층","11층 / 총 15층"),("방향","북동향 (주된 출입구 기준)"),("방/욕실 수","주거용 아니므로 생략"),("관리비","내부 관리규약에 따름"),("주차","가능 (건물 총 281대)"),("용도","공장 (지식산업센터)"),("사용승인일","2014.11.19"),("입주","즉시입주 가능")]
     y=485
     for k,v in rows:
-        d.text((70,y),k,font=F("SemiBold",43),fill=BLUE,anchor="lm"); d.text((315,y),v,font=F("SemiBold",47),fill=INK,anchor="lm"); y+=70
+        d.text((70,y),k,font=F("SemiBold",43),fill=BLUE,anchor="lm"); d.text((315,y),v,font=F("SemiBold",47),fill=INK,anchor="lm"); y+=64
     d.rounded_rectangle((40,1235,1040,1640),28,fill=BLUE)
     for yy,x,f in((1300,"우리벤처스퀘어부동산중개사무소",F("Bold",56)),(1400,"02-2672-0101",F("ExtraBold",96)),(1490,"대표 이찬호  |  개설등록번호 11560-2025-00049",F("SemiBold",41)),(1546,"서울특별시 영등포구 선유로 70, B102호",F("SemiBold",41)),(1600,"매물번호 G0000130",F("Medium",36))):
         d.text((540,yy),x,font=f,fill="white",anchor="mm")

@@ -2,8 +2,8 @@
 
 지산스퀘어 매물 홍보 영상 작업 모음
 
-- `videos/G0000130/`: 매물 G0000130 영상. **최종본은 `G0000130_reels_v3.mp4`**, 표지는 `G0000130_cover.png`
-  - `G0000130_reels.mp4`, `G0000130_reels_v2.mp4`, `watermark_sample.mp4`는 이전 버전
+- `videos/G0000130/`: 매물 G0000130 영상. **최종본은 `G0000130_reels_v4.mp4`**, 표지는 `G0000130_cover.png`
+  - `G0000130_reels.mp4`, `G0000130_reels_v2.mp4`, `G0000130_reels_v3.mp4`, `watermark_sample.mp4`는 이전 버전
 - `assets/`: 로고 (컬러, 워터마크용, 심볼 하얀 배경, 심볼 투명 배경)
 - `scripts/make_reels.py`: 최종 영상과 표지를 다시 만드는 스크립트 (자막과 매물 정보는 파일 안에서 수정)
 
