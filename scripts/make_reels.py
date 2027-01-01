@@ -16,7 +16,7 @@ W,H=1080,1920; BLUE=(21,101,168); SKY=(30,155,215); INK=(25,32,44); GR=(105,115,
 O=json.load(open(os.path.join(ROOT,"listings","office.json"),encoding="utf-8"))
 wm=Image.open(A+"logo_watermark.png").convert("RGBA")
 from PIL import ImageFilter
-wm.putalpha(wm.getchannel("A").point(lambda v:int(v*.65)))
+wm.putalpha(wm.getchannel("A").point(lambda v:int(v*.45)))
 BOX=(18,26,40,70)
 def base():
     c=Image.new("RGBA",(W,H),(0,0,0,0)); c.alpha_composite(wm,(W-wm.width-30,190)); return c
