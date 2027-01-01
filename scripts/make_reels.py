@@ -49,7 +49,7 @@ def end():
     rows=C["rows"]
     y=485
     for k,v in rows:
-        d.text((70,y),k,font=F("SemiBold",43),fill=BLUE,anchor="lm"); d.text((315,y),v,font=fit("SemiBold",47,v,715),fill=INK,anchor="lm"); y+=64
+        d.text((70,y),k,font=F("SemiBold",43),fill=BLUE,anchor="lm"); d.text((315,y),v,font=fit("SemiBold",47,v,715),fill=INK,anchor="lm"); y+=min(64,704//(len(rows)-1))
     d.rounded_rectangle((40,1235,1040,1640),28,fill=BLUE)
     for yy,x,f in((1300,O["name"],F("Bold",56)),(1400,O["phone"],F("ExtraBold",96)),(1490,f"대표 {O['owner']}  |  개설등록번호 {O['license']}",F("SemiBold",41)),(1546,O["address"],F("SemiBold",41)),(1600,f"매물번호 {NO}",F("Medium",36))):
         d.text((540,yy),x,font=f,fill="white",anchor="mm")
