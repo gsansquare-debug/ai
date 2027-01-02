@@ -78,7 +78,7 @@ c.alpha_composite(Image.open(A+"logo_watermark.png").convert("RGBA"),(40,290))
 d=ImageDraw.Draw(c); d.rounded_rectangle((70,985,430,1063),39,fill=SKY); d.text((250,1024),C["tag"],font=F("Bold",50),fill="white",anchor="mm")
 h,b,p,e=C["cover"]["text"]
 put(c,[((70,1155),h,fit("Black",134,h),"white"),((70,1272),b,fit("Bold",72,b),"white"),((70,1395),p,fit("ExtraBold",80,p),(255,214,64)),((70,1476),e,fit("SemiBold",48,e),"white")])
-c=c.convert("RGB"); c.save(COV)
+c=c.convert("RGB"); c.save(COV); c.crop((0,230,1080,1580)).save(out+NO+"_feed_4x5.png")
 subprocess.run(["ffmpeg","-v","error","-y","-loop","1","-t","1","-i",COV,"-vf","setsar=1","-c:v","libx264","-preset","veryfast","-crf","16","-pix_fmt","yuv420p","-r","30","-an","cov.mp4"],check=True)
 open("l3.txt","w").write("file 'cov.mp4'\n"+open("l.txt").read())
 subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","l3.txt","-c","copy","-movflags","+faststart",out+NO+"_reels.mp4"],check=True)
